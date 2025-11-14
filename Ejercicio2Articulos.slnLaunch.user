@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ejercicio2articulos.client\\ejercicio2articulos.client.esproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Ejercicio2Articulos.Server\\Ejercicio2Articulos.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
